@@ -20,9 +20,7 @@ npm install
 
 Create a `.env` file:
 
-```env
-PORT=8000
-```
+
 
 ## Run the Project
 
